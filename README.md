@@ -8,6 +8,8 @@ A acessibilidade nos anos iniciais do Ensino Fundamental é fundamental para gar
 
 Fundamentado no **Desenho Universal para a Aprendizagem (DUA)**, o jogo foi planejado para ser utilizado por professores do ensino regular e do Atendimento Educacional Especializado (AEE), podendo ser aplicado em diferentes contextos educacionais. Seu objetivo principal é promover o acesso ao currículo, o engajamento, a autonomia e a participação ativa dos estudantes através de práticas pedagógicas inclusivas.
 
+Como resultado prático da pesquisa, o jogo foi publicado e está totalmente disponível em ambiente web. A ferramenta foi projetada para ser utilizada de forma flexível em diferentes contextos educacionais e pode ser acessada livremente através do endereço eletrônico oficial: https://jogo-das-palavras-one.vercel.app/ 
+
 ## 🧩 Dinâmica e Fases do Jogo
 
 O objeto educacional foi estruturado em fases progressivas de aprendizado, englobando as seguintes etapas:
